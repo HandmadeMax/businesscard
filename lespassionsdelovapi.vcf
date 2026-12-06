@@ -1,11 +1,13 @@
 BEGIN:VCARD
 VERSION:3.0
-N:;;;;
-FN:Les passions de Lovapi
+N:Sloboda;Laurie;;;
+FN:Laurie Sloboda
 ORG:Les passions de Lovapi
-X-ABSShowAS;COMPANY
-TEL;TYPE=CELL,VOICE:06 07 35 88 82
+TEL;TYPE=CELL,VOICE:0607358882
 EMAIL;TYPE=PREF,INTERNET:lauriesloboda@laposte.net
-URL:https://www.facebook.com/profile.php?id=61558996714787
-ADR;TYPE=WORK:;;;Méteren;;59270;France
+item1.URL:https://www.facebook.com/profile.php?id=61558996714787
+item1.X-ABLabel:Facebook
+item2.URL:https://www.instagram.com/lespassionsdelovapi/
+item2.X-ABLabel:Instagram
+ADR;TYPE=WORK:;;Rue neuve;Méteren;;59270;France
 END:VCARD
