@@ -1,8 +1,9 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Les passions de Lovapi;;;;
-FN:Les passions de lovapi
-ORG: 
+N:;;;;
+FN:Les passions de Lovapi
+ORG:Les passions de Lovapi
+X-ABSShowAS;COMPANY
 TEL;TYPE=CELL,VOICE:06 07 35 88 82
 EMAIL;TYPE=PREF,INTERNET:lauriesloboda@laposte.net
 URL:https://www.facebook.com/profile.php?id=61558996714787
