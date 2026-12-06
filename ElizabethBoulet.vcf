@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:BOULET;Elizabeth;;;
+FN:NY
+ORG:Nom de l'entreprise
+TITLE:Fonction / Métier
+TEL;TYPE=CELL,VOICE:0612345678
+EMAIL;TYPE=PREF,INTERNET:contact@exemple.fr
+URL:https://www.siteweb.fr
+ADR;TYPE=WORK:;;10 rue de la Gare;METEREN;;59000;France
+END:VCARD
