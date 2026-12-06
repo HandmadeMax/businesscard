@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Test;Max;;;
+FN:Max Test
+ORG:HandMade Max
+TEL;TYPE=CELL,VOICE:0600000000
+EMAIL;TYPE=PREF,INTERNET:contact@handmademax.fr
+URL:https://www.handmademax.fr
+END:VCARD
