@@ -13,6 +13,6 @@ item3.URL:https://www.handmademax.fr/
 item3.X-ABLabel:Site Internet
 item4.URL:https://www.handmademax.fr/commander-en-ligne
 item4.X-ABLabel:Commander en ligne
-ADR;TYPE=WORK:;;Rue de la Fontaine;Méteren;;59270;France
+ADR;TYPE=ADRESSE:;;Rue de la Fontaine;Méteren;;59270;France
 NOTE:
 END:VCARD
