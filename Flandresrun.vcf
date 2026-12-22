@@ -1,1 +1,12 @@
-
+BEGIN:VCARD
+VERSION:3.0
+FN:Flandres Run
+TEL;TYPE=CELL,VOICE:03 28 41 61 40
+EMAIL;TYPE=PREF,INTERNET:lauriesloboda@laposte.net
+item1.URL:https://www.facebook.com/profile.php?id=61557511820534&locale=fr_FR
+item1.X-ABLabel:Facebook
+item3.URL:https://flandres-run-bailleul.fr
+item3.X-ABLabel:Site internet
+ADR;TYPE=WORK:;;46 place Charles de Gaulle;Bailleul;;59270;France
+NOTE:
+END:VCARD
